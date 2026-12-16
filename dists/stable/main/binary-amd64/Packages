@@ -1,14 +1,14 @@
 Package: idol
-Version: 0.11.2
+Version: 0.11.3
 Architecture: amd64
 Maintainer: Henri Lefebvre
-Installed-Size: 51592
+Installed-Size: 53782
 Depends: libc6 (>= 2.31), libstdc++6
-Filename: dists/stable/main/binary-amd64/idol_0.11.2_amd64.deb
-Size: 8925538
-MD5sum: 0e8789e4babf93ec56fdee1803d16e5b
-SHA1: 84359a949f64914e2616b092637718cd7bb812a3
-SHA256: 42629db68986208c9d453dcc14112e6e5266ed38482cef81c1a454f6d3af2993
+Filename: dists/stable/main/binary-amd64/idol_0.11.3_amd64.deb
+Size: 9497490
+MD5sum: eed7d4d7379b58e65707118a488637ba
+SHA1: 18bdb4409f78dec39a5705068bf84ce151c783a5
+SHA256: eb2f4b9f37e38e2312761c794f157dcebb33fc3d15201de9be325b0d63d91a56
 Section: libs
 Priority: optional
 Description: idol, a C++ framework for optimization
